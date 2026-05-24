@@ -1,0 +1,38 @@
+name: bahola_app
+description: Android-first OMR grading and education analytics app for bahoLA.
+publish_to: "none"
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.5.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  camera: ^0.11.0+2
+  cupertino_icons: ^1.0.8
+  file_picker: ^8.1.7
+  fl_chart: ^0.70.2
+  google_mlkit_text_recognition: ^0.14.0
+  http: ^1.2.2
+  image: ^4.5.2
+  intl: ^0.20.1
+  open_filex: ^4.6.0
+  path: ^1.9.0
+  path_provider: ^2.1.5
+  permission_handler: ^11.3.1
+  provider: ^6.1.2
+  shared_preferences: ^2.3.5
+  sqflite: ^2.4.1
+  url_launcher: ^6.3.1
+  uuid: ^4.5.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/branding/bahola_logo.png

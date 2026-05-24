@@ -1,0 +1,17 @@
+.env
+*.pyc
+__pycache__/
+.venv/
+venv/
+*.apk
+*.aab
+.idea/
+.vscode/
+evalbee_dev.db
+backend/app/storage/scans/*
+backend/app/storage/textbooks/*
+mobile/.dart_tool/
+mobile/build/
+mobile/.idea/
+mobile/android/local.properties
+mobile/android/.gradle/
